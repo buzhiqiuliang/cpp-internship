@@ -1,0 +1,6 @@
+12:00 INFO room=17 opened
+12:01 ERROR room=17 login timeout
+12:02 WARN room=17 retry
+12:03 ERROR room=17 save failed: ERROR from database
+12:04 INFO room=17 recovered
+12:05 ERROR room=21 disconnected
